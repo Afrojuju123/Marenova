@@ -76,7 +76,7 @@ export function TrackingPreferences() {
         </div>
         <div className="flex flex-wrap gap-3 lg:shrink-0">
           <button type="button" className={actionClass} onClick={() => save('decline')}>Decline tracking</button>
-          <button type="button" className={actionClass} onClick={() => save('allow')}>Allow tracking</button>
+          <button type="button" className={actionClass} onClick={() => save('allow')}>Allow</button>
         </div>
       </div>
     </section>}
