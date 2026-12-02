@@ -10,6 +10,7 @@ export function PixelNavigation() {
   useEffect(() => {
     if (pathname === previous.current) return
     previous.current = pathname
+    if (!document.cookie.split('; ').includes('marenova_tracking_v1=allow')) return
     const pixel = (window as Window & { fbq?: (command: 'track', event: 'PageView') => void }).fbq
     pixel?.('track', 'PageView')
   }, [pathname])

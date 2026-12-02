@@ -57,6 +57,7 @@ export default function RootLayout({
     <html lang="en" data-scroll-behavior="smooth" className={`${montserrat.variable} ${playfair.variable}`}>
       <head>
         <script id="meta-pixel" dangerouslySetInnerHTML={{ __html: `
+          if (document.cookie.split('; ').includes('marenova_tracking_v1=allow')) {
           !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
           n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
           n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];n.disablePushState=true;
@@ -65,10 +66,10 @@ export default function RootLayout({
           fbq('set','autoConfig',false,'1638427724702317');
           fbq('init','1638427724702317');
           fbq('track','PageView');
+          }
         ` }} />
       </head>
       <body>
-        <noscript><img height="1" width="1" style={{ display: 'none' }} alt="" src="https://www.facebook.com/tr?id=1638427724702317&ev=PageView&noscript=1" /></noscript>
         <PixelNavigation />
         <a
           href="#main-content"

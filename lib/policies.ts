@@ -18,7 +18,7 @@ export const policies: PracticePolicy[] = [
         paragraphs: [
           'This website does not offer medical intake forms, accept appointment requests, or collect patient portal credentials. Please do not send medical records, medication details, or other sensitive health information through unsecured channels.',
           'The site’s hosting and image-delivery providers may process technical information necessary to deliver pages, such as IP addresses, browser details, and request logs.',
-          'This website uses the Meta Pixel to measure page views for advertising. When you visit, Meta may receive the page URL, IP address, browser information, and cookie identifiers. Page URLs can reveal which mental health topics you read. Meta may associate this activity with your Facebook or Instagram account.',
+          'Advertising tracking is off unless you select Allow tracking. You can decline without losing access to the site. A browser cookie remembers your choice for up to 180 days. To change it, use Tracking preferences in the footer. Turning tracking off stops future page views; it does not delete data already shared. If you opt in, this website uses the Meta Pixel to measure page views for advertising. Meta may receive the page URL, IP address, browser information, and cookie identifiers. Page URLs can reveal which mental health topics you read. Meta may associate this activity with your Facebook or Instagram account.',
         ],
       },
       {
