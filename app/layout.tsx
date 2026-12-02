@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Montserrat, Playfair_Display } from 'next/font/google'
 import { AppointmentWidget } from '@/components/appointment-widget'
+import { PixelNavigation } from '@/components/pixel-navigation'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { ScrollReveals } from '@/components/scroll-reveals'
@@ -54,7 +55,22 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${montserrat.variable} ${playfair.variable}`}>
+      <head>
+        <script id="meta-pixel" dangerouslySetInnerHTML={{ __html: `
+          if (document.cookie.split('; ').includes('marenova_tracking_v1=allow')) {
+          !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+          n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];n.disablePushState=true;
+          t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+          fbq('set','autoConfig',false,'1638427724702317');
+          fbq('init','1638427724702317');
+          fbq('track','PageView');
+          }
+        ` }} />
+      </head>
       <body>
+        <PixelNavigation />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-5 focus:py-3 focus:text-primary-foreground"

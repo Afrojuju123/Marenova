@@ -4,6 +4,7 @@ import { ArrowUpRight, HeartHandshake, Info } from 'lucide-react'
 import { Separator } from '@/components/ui/separator'
 import { PracticeAction } from '@/components/practice-action'
 import { navigation, practice } from '@/lib/practice'
+import { TrackingPreferences } from '@/components/tracking-preferences'
 import { policies } from '@/lib/policies'
 
 export function SiteFooter() {
@@ -74,6 +75,7 @@ export function SiteFooter() {
           <Separator />
           <nav aria-label="Policies and accessibility" className="py-4">
             <ul className="flex flex-wrap gap-x-6 gap-y-1">
+              <li><TrackingPreferences /></li>
               {policies.map((policy) => (
                 <li key={policy.slug}>
                   <Link href={`/policies/${policy.slug}`} className="inline-flex min-h-11 items-center text-base leading-relaxed font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">{policy.title}</Link>
